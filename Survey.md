@@ -7,6 +7,7 @@
 - [Data Engineering — Complete Reference Guide From A-Z [2019]](https://towardsdatascience.com/data-engineering-complete-reference-guide-from-a-z-2019-852c308b15ed)  
 - [How To Become a Data Engineer](https://github.com/adilkhash/Data-Engineering-HowTo)
 - [Awesome Data Engineering](https://cyyeh.dev/blog/awesome-data-engineering/)
+- [Tools](https://github.com/igorbarinov/awesome-data-engineering)
 
 ## Data engineering project ideas
 
